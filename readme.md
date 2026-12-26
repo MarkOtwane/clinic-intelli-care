@@ -189,7 +189,7 @@ Key options include:
 
 
 
-## ✅ Current Status
+##  Current Status
 
 
 
@@ -197,7 +197,7 @@ The system is actively developed. Core patient and prescription workflows are co
 
 
 
-## 🧪 Testing
+##  Testing
 
 
 
