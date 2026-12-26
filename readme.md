@@ -14,8 +14,7 @@ Clinic IntelliCare is a full‑stack hospital management system that combines tr
 
 
 
-##  Key Features
-
+##  Key Features.
 
 
 ### Patient Experience
